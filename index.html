@@ -10,7 +10,7 @@ h3{font-size:1.05em;margin-top:1.6em}small{color:var(--muted)}a{color:var(--acce
 nav a{margin-right:1em}
 </style></head><body>
 <h1>NESTAHUJ! / Don't Download Me!</h1>
-<small>Zásady ochrany soukromí a podpora · Privacy Policy &amp; Support · verze 2.0 · platné od 1. 10. 2026 / effective 1 October 2026</small>
+<small>Zásady ochrany soukromí a podpora · Privacy Policy &amp; Support · verze 2.0 · aktualizováno 2. 10. 2026 / updated 2 October 2026</small>
 <nav><p><a href="#cs">Česky</a><a href="#en">English</a><a href="#podpora">Podpora / Support</a></p></nav>
 
 <h2 id="cs">Česky – Zásady ochrany soukromí (verze 2.0)</h2>
@@ -32,10 +32,10 @@ nav a{margin-right:1em}
 <p>Aby mohl Aplík poznat, že jste ho smazali a stáhli znovu, a patřičně to okomentovat, ukládá aplikace do klíčenky iOS (Keychain) jeden malý záznam: <strong>počet instalací na tomto zařízení a datum první instalace</strong>. Nic jiného – žádné jméno, žádný identifikátor zařízení ani osoby. Záznam v klíčence <strong>přežije smazání aplikace</strong>; proto tahle část. Slouží výhradně k uvítací hlášce po opětovné instalaci. Nemám k němu přístup a nemohu ho na dálku smazat; z obsahu (číslo a datum) nelze nikoho identifikovat. Při opětovné instalaci se počet instalací odešle jako součást jedné anonymní statistické události (viz níže), opět bez jakéhokoli identifikátoru osoby.</p>
 
 <h3>Anonymní statistiky používání</h3>
-<p>Aplikace používá službu TelemetryDeck (telemetrydeck.com, provozovaná v Německu), aby bylo vidět, které části aplikace se používají a kde selhává obchod. Odesílá se jen:</p>
+<p>Aplikace používá službu TelemetryDeck (telemetrydeck.com, provozovaná v Německu), aby bylo vidět, které části aplikace se používají a kde selhává obchod. Odesílá se tohle:</p>
 <ul>
-<li>název události a nejvýš jeden technický parametr: otevření aplikace, zahájení/dokončení/přerušení péče (např. „krmení“), typ reakce na telefon (např. „screenshot“), provedený vtip, dokončené sdílení, návrat z widgetu, zapnutí/vypnutí živé aktivity, změna ikony na ploše, výsledek načtení obchodu (kolik produktů se načetlo), opětovná instalace (kolikátá);</li>
-<li>verze aplikace, verze iOS, model zařízení a jazyk;</li>
+<li>název události s několika technickými údaji (typ nebo počet, nikdy nic, co napíšete): otevření aplikace (s počtem dní), zahájení/dokončení/přerušení péče (např. „krmení“), typ reakce na telefon (např. „screenshot“), provedený vtip, dokončené sdílení, otevření oznámení (které zprávy), návrat z widgetu (počet šťouchnutí a krmení), zapnutí/vypnutí živé aktivity, změna ikony na ploše, výsledek načtení obchodu (kolik produktů se načetlo, které chybí nebo že načtení selhalo), opětovná instalace (kolikátá) a automatické události SDK „začátek relace“ a „nová instalace“;</li>
+<li>verze a sestavení aplikace, verze iOS, model zařízení, velikost a orientace displeje, jazyk, region a časové pásmo, světlý/tmavý režim, nastavení zpřístupnění zobrazení (např. velikost písma, omezení pohybu), datum a hodina použití a jednoduché počty používání (datum prvního spuštění, počet relací a dní používání, délka relace);</li>
 <li>anonymní identifikátor zařízení, který TelemetryDeck před uložením jednosměrně zahashuje (nejde z něj zpět získat zařízení ani osobu).</li>
 </ul>
 <p>Údaje nejsou spojené s vaší identitou ani s Apple ID, nepoužívají se k reklamě ani ke sledování napříč aplikacemi a aplikace nikdy nepožádá o souhlas se sledováním (App Tracking Transparency), protože nic takového nedělá. V App Storu je to uvedeno jako „Identifikátory zařízení“ a „Interakce s produktem“ pro účel „Analytika“, „Nespojené s vámi“. Tuto část můžeme v některé z příštích verzí úplně odstranit; pak zmizí i z těchto zásad a z údajů v App Storu.</p>
@@ -70,6 +70,7 @@ nav a{margin-right:1em}
 
 <h3>Změny</h3>
 <ul>
+<li>2. 10. 2026 – úplný výčet údajů v anonymních statistikách (včetně automatických údajů nástroje TelemetryDeck).</li>
 <li>1. 10. 2026 – verze 2.0: nový pokoj, hlas, widget, živá aktivita, počítadlo instalací v klíčence, upřesnění statistik a práce s funkcemi telefonu.</li>
 <li>4. 7. 2026 – první verze (1.x).</li>
 </ul>
@@ -93,10 +94,10 @@ nav a{margin-right:1em}
 <p>So that Appy can notice you deleted and reinstalled him, and comment on it, the app keeps one small record in the iOS Keychain: <strong>the number of installs on this device and the date of the first install</strong>. Nothing else: no name, no device or personal identifier. This Keychain record <strong>survives deleting the app</strong>, which is why it gets its own section. It is used only for the welcome-back line after a reinstall. I cannot read it or delete it remotely, and its content (a number and a date) identifies nobody. On a reinstall the install count is sent as part of one anonymous statistics event (see below), again without any personal identifier.</p>
 
 <h3>Anonymous usage statistics</h3>
-<p>The app uses TelemetryDeck (telemetrydeck.com, operated in Germany) to see which parts of the app are used and where the store fails. Only this is sent:</p>
+<p>The app uses TelemetryDeck (telemetrydeck.com, operated in Germany) to see which parts of the app are used and where the store fails. This is what is sent:</p>
 <ul>
-<li>an event name with at most one technical parameter: app opened, care started/completed/interrupted (e.g. "feed"), type of phone reaction (e.g. "screenshot"), gag performed, share completed, return from the widget, Live Activity turned on/off, Home Screen icon changed, store load result (how many products loaded), reinstall (which one);</li>
-<li>app version, iOS version, device model and language;</li>
+<li>an event name with a few technical values (a type or a count, never anything you type): app opened (with the day count), care started/completed/interrupted (e.g. "feed"), type of phone reaction (e.g. "screenshot"), gag performed, share completed, notification opened (which message), return from the widget (number of pokes and feeds), Live Activity turned on/off, Home Screen icon changed, store load result (how many products loaded, which are missing or that loading failed), reinstall (which one), plus the SDK's automatic "session started" and "new install detected" events;</li>
+<li>app version and build, iOS version, device model, screen size and orientation, language, region and time zone, light/dark mode, accessibility display settings (e.g. text size, reduce motion), date and hour of use, and simple usage counts (date of first use, number of sessions and days used, session length);</li>
 <li>an anonymous device identifier that TelemetryDeck hashes one-way before storing it (it cannot be turned back into a device or a person).</li>
 </ul>
 <p>The data is not linked to your identity or Apple Account, is not used for advertising or cross-app tracking, and the app never shows the App Tracking Transparency prompt because it does no tracking. In the App Store this appears as "Device ID" and "Product Interaction" for the purpose "Analytics", "Data Not Linked to You". This part may be removed entirely in a later version; it will then disappear from this policy and from the App Store privacy details.</p>
@@ -131,6 +132,7 @@ nav a{margin-right:1em}
 
 <h3>Changes</h3>
 <ul>
+<li>2 October 2026 – complete list of the data in the anonymous statistics (including what the TelemetryDeck SDK adds automatically).</li>
 <li>1 October 2026 – version 2.0: new room, voice, widget, Live Activity, Keychain install counter, clarified statistics and phone features.</li>
 <li>4 July 2026 – first version (1.x).</li>
 </ul>
